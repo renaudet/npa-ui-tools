@@ -1,0 +1,22 @@
+{
+	"Panel": {"version": "1.0.0","dependency":"/uiTools/js/components/panel.js"},
+	"NavBar": {"version": "1.0.0","dependency":"/uiTools/js/components/navBar.js"},
+	"Notifier": {"version": "1.0.0","dependency":"/uiTools/js/components/notifier.js"},
+	"Card": {"version": "1.0.0","dependency":"/uiTools/js/components/card.js"},
+	"Datatable": {"version": "1.0.0","dependency":"/uiTools/js/components/datatable.js"},
+	"Editor": {"version": "1.0.0","dependency":"/uiTools/js/components/editor.js"},
+	"Toolbar": {"version": "1.0.0","dependency":"/uiTools/js/components/toolbar.js"},
+	"DataManager": {"version": "1.0.0","dependency":"/uiTools/js/utils/dataManager.js"},
+	"ModalDialog": {"version": "1.0.0","dependency":"/uiTools/js/components/modal.js"},
+	"Form": {"version": "1.0.0","dependency":"/uiTools/js/components/form.js"},
+	"SelectionList": {"version": "1.0.0","dependency":"/uiTools/js/components/selectionList.js"},
+	"TabPane": {"version": "1.0.0","dependency":"/uiTools/js/components/tabpane.js"},
+	"Carousel": {"version": "1.0.0","dependency":"/uiTools/js/components/carousel.js"},
+	"VerticalMenu": {"version": "1.0.0","dependency":"/uiTools/js/components/verticalMenu.js"},
+	"HtmlImport": {"version": "1.0.0","dependency":"/uiTools/js/components/htmlImport.js"},
+	"DynamicActionLoader": {"version": "1.0.0","dependency":"/uiTools/js/components/dynamicActionLoader.js"},
+	"Console": {"version": "1.0.0","dependency":"/uiTools/js/components/console.js"},
+	"ReactiveDataManager": {"version": "1.0.0","dependency":"/uiTools/js/utils/reactiveDataManager.js"},
+	"Accordion": {"version": "1.0.0","dependency":"/uiTools/js/components/accordion.js"},
+	"Splitter": {"version": "1.0.0","dependency":"/uiTools/js/components/splitter.js"}
+}
